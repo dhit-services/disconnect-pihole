@@ -305,6 +305,8 @@ adscience.nl
 adsco.re
 adserver.com
 adserver.yahoo.com
+adserver1-images.backbeatmedia.com
+adserver1.backbeatmedia.com
 adserverplus.com
 adserverpub.com
 adservice.google.com
@@ -421,6 +423,7 @@ aggregateknowledge.com
 agilecrm.com
 agilemeasure.com
 agkn.com
+agma-analytics.de
 agreeablearch.com
 agreeabletouch.com
 ai.trk42.net
@@ -643,7 +646,6 @@ b112j.com
 b2.ai
 b2c.com
 b3mxnuvcer.com
-backbeatmedia.com
 badgerabbit.com
 bagbeam.com
 baidu.com
@@ -812,6 +814,7 @@ bucksense.com
 bufferapp.com
 bugsnag.com
 buildingknife.com
+bullseye.backbeatmedia.com
 bumlam.com
 bunchball.com
 bungeesleeves.com
@@ -2078,6 +2081,7 @@ icfcdn.com
 icptrack.com
 icrossing.com
 id5-sync.com
+id5-tech.io
 idg.com
 ientry.com
 ignitad.com
@@ -2312,6 +2316,7 @@ leadfeeder.com
 leadforce1.com
 leadforensics.com
 leadformix.com
+leadid.com
 leadinfo.net
 leadlander.com
 leadplace.fr
@@ -2325,6 +2330,7 @@ lessonsnetwork.com
 levexis.com
 lf-c-flwb.bytetos.com
 lf16-tiktok-web.tiktokcdn-us.com
+lfeeder.com
 lfstmedia.com
 liadm.com
 libertystmedia.com
@@ -3436,6 +3442,7 @@ rocketmail.com
 rockstarwriter.com
 roeyecdn.com
 roia.biz
+roimediaconsultants.com
 roiservice.com
 rokt.com
 rollconnection.com
@@ -3967,6 +3974,7 @@ thrtle.com
 thumbs.nosto.com
 tiktok.com
 tiktokv.us
+tiktokw.us
 tinyletter.com
 tinypass.com
 tinyswans.com
